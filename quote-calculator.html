@@ -670,12 +670,16 @@ function showQuote(){
   var emb = embassyLines(svc.kind, d, n);
   var destName = DEST_NAMES[d];
   var peopleWord = n === 1 ? "1 person" : n + " people";
+  var isFamily = svc.perPerson && n > 1;
   var h = '<span class="big">' + money("R", serviceTotal) + '</span>';
-  h += '<p>Our service charge for ' + esc(svc.label.toLowerCase()) + ' — ' + esc(destName) + ', ' + peopleWord + '. This is what you pay Good Luck Visa Consultants.</p>';
+  h += '<p>Our service charge for ' + esc(svc.label.toLowerCase()) + ' — ' + esc(destName) + ', ' + peopleWord + '. This is what you pay Good Luck Visa Consultants.' + (isFamily ? ' The total above is before the family discount.' : '') + '</p>';
   h += '<ul>';
-  h += '<li>Our service charge: ' + (svc.perPerson ? money("R", charge) + " per person × " + n : money("R", charge) + " per case") + ' = <b>' + money("R", serviceTotal) + '</b></li>';
+  h += '<li>Our service charge: ' + (svc.perPerson ? money("R", charge) + " per person × " + n : money("R", charge) + " per case") + ' = <b>' + money("R", serviceTotal) + '</b>' + (isFamily ? ' (before family discount)' : '') + '</li>';
   emb.lines.forEach(function(l){ h += '<li>' + l + '</li>'; });
   h += '</ul>';
+  if(isFamily){
+    h += '<div class="warnbox"><p><b>Travelling as a family?</b> A special discount applies depending on your family size — the final price is agreed with us on WhatsApp.</p></div>';
+  }
   h += '<p><b>Embassy fees are paid to the embassy, not to us</b> — in the currency shown above. ' +
     (svc.kind === "flat" ? '' : 'Government fees are not refunded if the visa is refused (except Japan, where no fee is charged if the visa is not issued).') + '</p>';
   emb.notes.forEach(function(t){ h += '<p>' + esc(t) + '</p>'; });
@@ -687,7 +691,8 @@ function showQuote(){
   var waNum = document.getElementById("qWa").value.trim();
   var waText = "Hello, I used your Instant Quote Calculator. " +
     "Service: " + svc.label + ". Destination: " + destName + ". People: " + n + ". " +
-    "Estimated service charge: " + money("R", serviceTotal) + ". Embassy fee: " + emb.feeText + ". " +
+    "Estimated service charge: " + money("R", serviceTotal) + (isFamily ? " (before family discount)" : "") + ". Embassy fee: " + emb.feeText + ". " +
+    (isFamily ? "Family discount to be negotiated. " : "") +
     (waNum ? "My WhatsApp number is " + waNum + ". " : "") +
     "Please confirm the final price and help me with my application.";
   document.getElementById("quoteWa").href = waLink(waText);
