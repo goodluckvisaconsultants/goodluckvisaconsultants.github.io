@@ -655,7 +655,7 @@ function embassyLines(kind, d, n){
     } else if(d === "france"){
       L.push("Long-stay student visa (VLS-TS): " + n + " × €99 = <b>" + money("€", 99 * n) + "</b>");
       feeText = money("€", 99 * n);
-      N.push("In countries using the Études en France procedure — including Pakistan — the visa fee is €50 instead of €99. Within three months of arriving you validate the visa online and pay a further €100 tax.");
+      N.push("In countries using the Études en France procedure, the visa fee is €50 instead of €99. Within three months of arriving you validate the visa online and pay a further €100 tax.");
       src = srcLink("https://france-visas.gouv.fr/", "France-Visas — official French government visa portal");
     }
   } else if(kind === "flat"){
