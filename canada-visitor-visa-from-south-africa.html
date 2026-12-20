@@ -321,13 +321,19 @@
   .menu-btn{display:none;margin-left:auto;background:var(--surface2);border:1px solid var(--line);border-radius:9px;padding:8px 14px;font-weight:700;cursor:pointer;min-height:44px;color:var(--ink)}
   @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 
-  /* SOCIAL FOLLOW ROW */
-  .social-follow{margin-top:28px;padding-top:20px;border-top:1px solid var(--line,#d8e2dc)}
-  .social-follow h4{margin:0 0 12px;letter-spacing:.04em}
-  .social-row{display:flex;flex-wrap:wrap;gap:10px}
-  .social-row a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border:1.5px solid var(--brand,#0d5c46);border-radius:999px;color:var(--brand,#0d5c46);font-weight:700;text-decoration:none}
-  .social-row a:hover{background:var(--brand-soft,#e2efe9)}
-  .social-row a:focus-visible{outline:3px solid var(--accent,#b97e1e);outline-offset:3px}
+  /* SOCIAL FOLLOW ROW - APP ICON BUTTONS */
+  .social-follow{margin-top:28px;padding-top:20px;border-top:1px solid var(--line,#d8e2dc);text-align:center}
+  .social-follow h3,.social-follow h4{margin:0 0 14px;letter-spacing:.06em}
+  .social-row{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
+  .social-row a{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:inherit;font-size:11px;font-weight:700;letter-spacing:.05em}
+  .social-icon{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 8px rgba(0,0,0,.22);transition:transform .15s ease,opacity .15s ease}
+  .social-icon svg{width:27px;height:27px;display:block}
+  .social-icon.fb{background:#1877F2}
+  .social-icon.ig{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);border-radius:14px}
+  .social-icon.th{background:#000}
+  .social-icon.wa{background:#25D366}
+  .social-row a:hover .social-icon{transform:translateY(-3px);opacity:.92}
+  .social-row a:focus-visible{outline:3px solid var(--accent,#b97e1e);outline-offset:4px;border-radius:12px}
 </style>
 </head>
 <body>
@@ -515,10 +521,10 @@
     <div class="social-follow">
       <h4>FOLLOW US</h4>
       <div class="social-row">
-        <a href="https://www.facebook.com/goodluckvisaconsultants/" target="_blank" rel="noopener" aria-label="Good Luck Visa Consultants on Facebook">FACEBOOK</a>
-        <a href="https://www.instagram.com/good_luck_visa_consultant_/" target="_blank" rel="noopener" aria-label="Good Luck Visa Consultants on Instagram">INSTAGRAM</a>
-        <a href="https://www.threads.com/@good_luck_visa_consultant_" target="_blank" rel="noopener" aria-label="Good Luck Visa Consultants on Threads">THREADS</a>
-        <a href="https://wa.me/27656163882" target="_blank" rel="noopener" aria-label="Chat with Good Luck Visa Consultants on WhatsApp">WHATSAPP</a>
+        <a href="https://www.facebook.com/goodluckvisaconsultants/" target="_blank" rel="noopener" aria-label="Good Luck Visa Consultants on Facebook"><span class="social-icon fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M13.6 21.5v-7.2h2.42l.36-2.81H13.6V9.7c0-.81.23-1.37 1.4-1.37h1.5V5.82c-.26-.03-1.15-.11-2.18-.11-2.16 0-3.64 1.32-3.64 3.74v2.04H8.25v2.81h2.43v7.2h2.92z"/></svg></span>FACEBOOK</a>
+        <a href="https://www.instagram.com/good_luck_visa_consultant_/" target="_blank" rel="noopener" aria-label="Good Luck Visa Consultants on Instagram"><span class="social-icon ig"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.9"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.25" fill="#fff" stroke="none"/></svg></span>INSTAGRAM</a>
+        <a href="https://www.threads.com/@good_luck_visa_consultant_" target="_blank" rel="noopener" aria-label="Good Luck Visa Consultants on Threads"><span class="social-icon th"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"><path d="M19.6 6.2A8.6 8.6 0 1 0 20.8 13"/><circle cx="12" cy="12" r="3.4"/><path d="M15.4 8.8v5.4a2.4 2.4 0 0 0 4.8 0V12"/></svg></span>THREADS</a>
+        <a href="https://wa.me/27656163882" target="_blank" rel="noopener" aria-label="Chat with Good Luck Visa Consultants on WhatsApp"><span class="social-icon wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm5.42 14.13c-.23.64-1.33 1.22-1.85 1.27-.47.05-1.07.24-3.6-.75-3.04-1.2-4.98-4.3-5.13-4.5-.15-.2-1.23-1.63-1.23-3.11 0-1.48.78-2.21 1.05-2.51.28-.3.6-.38.8-.38h.58c.18 0 .43-.07.67.51.24.58.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.32.39-.45.52-.15.15-.31.32-.13.62.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.23.58.35.07.13.07.73-.16 1.37z"/></svg></span>WHATSAPP</a>
       </div>
     </div>
     <p class="fine" style="margin-top:24px">Good Luck Visa Consultants is an independent consultancy. We are not an embassy, consulate or government body, and we cannot guarantee any visa outcome — all decisions rest with the relevant authority. Official application links on this site point to the government or authorised centre for each destination.</p>
