@@ -726,20 +726,14 @@ document.getElementById("quoteBtn").addEventListener("click", showQuote);
 document.getElementById("quoteReset").addEventListener("click", resetQuote);
 fillDests();
 
-/* Mobile menu */
-var menuBtn = document.getElementById("menuBtn");
-var mainNav = document.getElementById("mainNav");
-menuBtn.addEventListener("click", function(){
-  var open = mainNav.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-});
-mainNav.querySelectorAll("a").forEach(function(a){
-  a.addEventListener("click", function(){ mainNav.classList.remove("open"); menuBtn.setAttribute("aria-expanded","false"); });
-});
 if (typeof module !== "undefined" && module.exports) {
   module.exports = { SERVICES: SERVICES, TOURIST_CHARGE: TOURIST_CHARGE, DESTS_FOR: DESTS_FOR, embassyLines: embassyLines };
 }
 
+</script>
+<script>
+/* Mobile menu (independent) */
+(function(){var b=document.getElementById("menuBtn"),n=document.getElementById("mainNav");if(!b||!n||b.dataset.menuBound)return;b.dataset.menuBound="1";b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){n.classList.remove("open");b.setAttribute("aria-expanded","false");});});})();
 </script>
 </body>
 </html>
