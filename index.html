@@ -132,6 +132,16 @@
   .hero figcaption{font-size:13px;color:var(--ink2);padding:10px 2px 0;background:var(--bg)}
   /* Trust strip */
   .strip{background:var(--brand);color:#fff}
+
+  /* Fancy front banner */
+  .front-banner{position:relative;overflow:hidden;background:#062e22;color:#fff}
+  .front-banner img{width:100%;height:clamp(300px,38vw,520px);object-fit:cover;object-position:right center;display:block}
+  .front-banner .overlay{position:absolute;inset:0;display:flex;align-items:center;background:linear-gradient(90deg,rgba(4,38,28,.88) 0%,rgba(4,38,28,.62) 42%,rgba(4,38,28,0) 72%)}
+  .front-banner .overlay .wrap{width:100%}
+  .front-banner h2{margin:0 0 10px;font-size:clamp(28px,5vw,56px);line-height:1.05;letter-spacing:.02em;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45);max-width:12em}
+  .front-banner p{margin:0 0 20px;font-size:clamp(16px,2.2vw,22px);font-weight:700;color:#f3d98b;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+  .front-banner .btn{display:inline-flex}
+  @media (max-width:640px){.front-banner img{height:340px;object-position:72% center}.front-banner .overlay{background:linear-gradient(90deg,rgba(4,38,28,.9) 0%,rgba(4,38,28,.66) 58%,rgba(4,38,28,.12) 100%)}.front-banner h2{font-size:32px}}
   /* Notice banner */
   .notice-banner{background:#b3261e;color:#fff;text-align:center;padding:12px 16px;font-weight:700;font-size:16px;letter-spacing:.02em}
   @media (prefers-color-scheme: dark){.strip{background:var(--surface2);color:var(--ink)}}
@@ -314,6 +324,17 @@
 <div class="notice-banner" role="note">WE DO NOT OFFER DONE-BASIS VISAS OR FAKE DOCUMENT PREPARATION SERVICES.</div>
 
 <main id="top">
+
+
+  <!-- FANCY FRONT BANNER -->
+  <section class="front-banner" aria-label="Good Luck Visa Consultants">
+    <img src="assets/home/good-luck-banner.webp" alt="Good Luck Visa Consultants — passport and world landmarks" width="1600" height="600" fetchpriority="high" />
+    <div class="overlay"><div class="wrap">
+      <h2>GOOD LUCK VISA CONSULTANTS</h2>
+      <p>Tourist &amp; Student Visa Help</p>
+      <a class="btn wa" href="https://wa.me/27656163882?text=Hello%20Good%20Luck%20Visa%20Consultants%2C%20I%20need%20help%20with%20a%20visa.%20My%20destination%20is%20" target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+    </div></div>
+  </section>
 
   <!-- HERO -->
   <div class="hero">
