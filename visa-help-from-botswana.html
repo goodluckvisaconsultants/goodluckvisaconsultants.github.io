@@ -232,11 +232,91 @@
   .social-icon.wa{background:#25D366}
   .social-row a:hover .social-icon{transform:translateY(-3px);opacity:.92}
   .social-row a:focus-visible{outline:3px solid var(--accent,#b97e1e);outline-offset:4px;border-radius:12px}
+
+  /* ===== GOOD LUCK LUXURY THEME: deep green + gold (1 Jan 2027) ===== */
+  :root{--gl-deep:#04291d;--gl-green:#0a4a35;--gl-green2:#0d5c46;--gl-gold:#c9972f;--gl-gold2:#e8c66a;--gl-cream:#fbf6ea;--gl-line-gold:#d9bd7a}
+  body{background:radial-gradient(900px 420px at 85% -80px,rgba(201,151,47,.16),transparent 60%),radial-gradient(700px 380px at -120px 320px,rgba(13,92,70,.12),transparent 60%),linear-gradient(180deg,#fdfaf2 0%,#f7f3e7 46%,#eef3ec 100%);background-attachment:fixed}
+  ::selection{background:var(--gl-gold2);color:var(--gl-deep)}
+  h1,h2{color:var(--gl-deep)}
+  h3,h4{color:var(--gl-green)}
+  .sec-head h2,.sec-head h1{position:relative;padding-bottom:14px}
+  .sec-head h2::after,.sec-head h1::after{content:"";position:absolute;left:0;bottom:0;width:72px;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--gl-gold),var(--gl-gold2),transparent)}
+  a{color:var(--gl-green2)}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gl-gold);outline-offset:2px}
+  /* Header: deep green + gold */
+  header.site{background:linear-gradient(100deg,#03231a 0%,#06402e 55%,#0a563c 100%);border-bottom:3px solid var(--gl-gold);box-shadow:0 8px 26px rgba(4,41,29,.35)}
+  .brand{color:#fff}
+  .brand b{color:#fff;letter-spacing:.01em}
+  .brand span{color:#e8c66a}
+  .brand .mark{background:linear-gradient(145deg,#f0d48a,#c9972f 60%,#9a701d);color:#04291d;border:1px solid #f3d98b;box-shadow:0 4px 14px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.6)}
+  nav.main a{color:#f3ead2}
+  nav.main a:hover{background:rgba(232,198,106,.18);color:#fff}
+  .menu-btn{background:rgba(232,198,106,.14) !important;border:1.5px solid var(--gl-gold) !important;color:#f3d98b !important}
+  /* Red banner stays red */
+  .notice-banner{background:#b3261e !important;color:#fff !important;box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+  /* Decorative banner strip on inner pages */
+  .theme-strip{height:clamp(84px,14vw,150px);overflow:hidden;border-bottom:3px solid var(--gl-gold);background:#062e22}
+  .theme-strip img{width:100%;height:100%;object-fit:cover;object-position:right 42%}
+  .front-banner{border-bottom:4px solid var(--gl-gold)}
+  .front-banner h2{color:#fff}
+  .front-banner h2::after{display:none}
+  /* Hero */
+  .hero{background:linear-gradient(120deg,rgba(4,41,29,.06),rgba(201,151,47,.10) 55%,transparent)}
+  .hero h1 em{color:var(--gl-green2)}
+  .hero figure{border:3px solid var(--gl-line-gold);box-shadow:0 22px 48px rgba(4,41,29,.28)}
+  /* Buttons */
+  .btn{background:linear-gradient(135deg,#0d6a4e,#06402e);color:#fff;border:1px solid #0a4a35;box-shadow:0 8px 20px rgba(6,64,46,.32),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .16s ease,box-shadow .16s ease}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 13px 26px rgba(6,64,46,.38)}
+  .btn.wa{background:linear-gradient(135deg,#27c464,#128c4b);border-color:#128c4b;color:#fff}
+  .btn.ghost{background:rgba(251,246,234,.75);color:var(--gl-green);border:1.5px solid var(--gl-gold)}
+  .btn.ghost:hover{background:#f7ecd4}
+  /* Trust strip */
+  .strip{background:linear-gradient(100deg,#03231a,#0a563c 60%,#7a5c17 135%);border-top:2px solid var(--gl-gold);border-bottom:2px solid var(--gl-gold);color:#fff}
+  .strip .cell b{color:#f3d98b}
+  /* Sections + cards */
+  section.block:nth-of-type(even){background:linear-gradient(180deg,rgba(13,92,70,.055),rgba(201,151,47,.06));border-top:1px solid rgba(217,189,122,.45);border-bottom:1px solid rgba(217,189,122,.45)}
+  .svc,.dest,.tool,.step,.card,.honest,.pathway,.faq details,.dest-detail,.canada-source,.trip-row{border:1px solid var(--gl-line-gold);box-shadow:0 10px 28px rgba(4,41,29,.10);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+  .svc,.tool,.card,.honest{border-top:4px solid var(--gl-gold)}
+  .svc:hover,.dest:hover,.step:hover,.pathway:hover,.tool:hover{transform:translateY(-4px);border-color:var(--gl-gold);box-shadow:0 20px 40px rgba(4,41,29,.18)}
+  .dest img{filter:saturate(1.12) contrast(1.03)}
+  .dest .region,.svc .tag{color:#8a6414}
+  .svc .tag{background:linear-gradient(120deg,#f7ecd4,#efd9a0);border:1px solid var(--gl-line-gold)}
+  .step .n{background:linear-gradient(145deg,#f0d48a,#c9972f);color:#04291d;box-shadow:0 5px 14px rgba(201,151,47,.4)}
+  .evisa-names span,.usa-full-list li{border:1px solid var(--gl-line-gold);box-shadow:0 5px 14px rgba(4,41,29,.07)}
+  .usa-code{background:linear-gradient(135deg,#0d6a4e,#06402e);color:#f3d98b}
+  .filters button{border-color:var(--gl-line-gold)}
+  .filters button[aria-pressed="true"]{background:linear-gradient(135deg,#0d6a4e,#06402e);border-color:var(--gl-gold);color:#fff}
+  .faq summary::after{color:var(--gl-gold)}
+  .faq details[open]{border-color:var(--gl-gold)}
+  .tool .result{background:linear-gradient(120deg,#e2efe9,#f7ecd4);border:1px solid var(--gl-line-gold)}
+  input:focus,select:focus,textarea:focus{outline:3px solid rgba(201,151,47,.45);border-color:var(--gl-gold) !important}
+  /* Footer: deep green + gold */
+  footer.site{background:linear-gradient(160deg,#03231a 0%,#06402e 70%,#0a4a35 100%);border-top:4px solid var(--gl-gold);color:#d9e8de}
+  footer.site h3,footer.site h4{color:#f3d98b}
+  footer.site p,footer.site li{color:#cfe0d4}
+  footer.site a{color:#f3ead2}
+  footer.site a:hover{color:#f3d98b}
+  footer.site .social-follow{border-top-color:rgba(232,198,106,.4)}
+  .wa-float{box-shadow:0 12px 30px rgba(18,140,75,.45),0 0 0 2px rgba(243,217,139,.85)}
+  @media (max-width:900px){
+    nav.main.open{background:linear-gradient(180deg,#06402e,#03231a);border-bottom:3px solid var(--gl-gold);box-shadow:0 18px 34px rgba(4,41,29,.4)}
+    nav.main.open a{color:#f3ead2;border-bottom:1px solid rgba(232,198,106,.18)}
+  }
+  @media (prefers-color-scheme:dark){
+    body{background:radial-gradient(900px 420px at 85% -80px,rgba(201,151,47,.14),transparent 60%),linear-gradient(180deg,#0a1712,#0e1d16 55%,#0a1712)}
+    h1,h2{color:#f3ead2} h3,h4{color:#e8c66a}
+    .btn.ghost{background:transparent;color:#f3d98b}
+    section.block:nth-of-type(even){background:linear-gradient(180deg,rgba(232,198,106,.05),rgba(13,92,70,.10))}
+    .svc,.dest,.tool,.step,.card,.honest,.pathway,.faq details{box-shadow:0 12px 30px rgba(0,0,0,.4)}
+  }
+  @media (prefers-reduced-motion:reduce){.btn,.svc,.dest,.step,.pathway,.tool{transition:none}.btn:hover,.svc:hover,.dest:hover,.step:hover,.pathway:hover,.tool:hover{transform:none}}
 </style><meta name="twitter:card" content="summary" /><meta name="twitter:title" content="Visa Help from Botswana | Online | Good Luck Visa" /><meta name="twitter:description" content="Online visa help from Botswana for USA, UK, Canada, Schengen, Australia and student visas. Johannesburg consultancy, WhatsApp +27 65 616 3882." /></head><body>
 <header class="site"><div class="wrap bar"><a class="brand" href="index.html" aria-label="Good Luck Visa Consultants — home"><span class="mark" aria-hidden="true">GL</span><span><b>Good Luck Visa Consultants</b><span>Tourist &amp; student visa help, done carefully</span></span></a>
 <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
 <nav class="main" id="mainNav" aria-label="Main"><a href="index.html#destinations">DESTINATIONS</a><a href="services.html">SERVICES</a><a href="index.html#free-tools">FREE TOOLS</a><a href="digital-services.html">DIGITAL SERVICES</a><a href="quote-calculator.html">INSTANT QUOTE</a><a href="contact.html">CONTACT</a></nav></div></header>
 <div class="notice-banner" role="note">WE DO NOT OFFER DONE-BASIS VISAS OR FAKE DOCUMENT PREPARATION SERVICES.</div>
+<div class="theme-strip" aria-hidden="true"><img src="assets/home/good-luck-banner.webp" alt="" width="1600" height="600" loading="lazy" /></div>
+
 <main>
 <section class="block"><div class="wrap"><div class="sec-head"><h1>VISA HELP FROM BOTSWANA — ONLINE</h1><p>Applying for a tourist or student visa from Botswana? Good Luck Visa Consultants, based in Johannesburg, prepares your file entirely online on WhatsApp and email. You submit and attend appointments through the official channel in Botswana; we make sure your file is complete, consistent and honest.</p></div></div></section>
 <section class="block"><div class="wrap"><div class="sec-head"><h2>POPULAR DESTINATIONS FROM BOTSWANA</h2></div><p>Clients in Botswana most often ask about the <a href="usa-visa-from-south-africa.html">USA B1/B2 visitor visa</a>, <a href="uk-visitor-visa-from-south-africa.html">UK visitor visa</a>, <a href="canada-visitor-visa-from-south-africa.html">Canada visitor visa</a>, <a href="schengen-visa-from-south-africa.html">Schengen visa</a>, <a href="australia-visitor-visa.html">Australia visitor visa</a>, <a href="japan-evisa.html">Japan eVisa</a> and <a href="malaysia-evisa.html">Malaysia eVisa</a>, plus <a href="student-visa-guide.html">student visas</a>. The guide pages are written from South Africa, but the document logic — purpose, funds and ties to home — is the same from Gaborone or anywhere in Botswana; we adapt the submission route to your passport and residence.</p><p>Requirements depend on your passport, not only on where you live. Message us your passport country and residence first, and we confirm the correct official route and current government fee before you pay anything.</p></div></section>
