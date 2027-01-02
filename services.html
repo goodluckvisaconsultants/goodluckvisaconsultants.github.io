@@ -310,6 +310,17 @@
     .svc,.dest,.tool,.step,.card,.honest,.pathway,.faq details{box-shadow:0 12px 30px rgba(0,0,0,.4)}
   }
   @media (prefers-reduced-motion:reduce){.btn,.svc,.dest,.step,.pathway,.tool{transition:none}.btn:hover,.svc:hover,.dest:hover,.step:hover,.pathway:hover,.tool:hover{transform:none}}
+
+  /* Mobile banner: show full image, no thin crop */
+  @media (max-width:700px){
+    .theme-strip{height:auto;aspect-ratio:8/3}
+    .theme-strip img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+    .front-banner{display:flex;flex-direction:column}
+    .front-banner img{width:100%;height:auto;aspect-ratio:8/3;object-fit:cover;object-position:center}
+    .front-banner .overlay{position:static;background:linear-gradient(100deg,#03231a,#06402e 65%,#0a563c);padding:18px 0 22px}
+    .front-banner h2{font-size:27px;margin:0 0 6px}
+    .front-banner p{font-size:16px;margin:0 0 14px}
+  }
 </style><meta name="twitter:card" content="summary" /><meta name="twitter:title" content="Visa Services South Africa &amp; Worldwide | Good Luck Visa" /><meta name="twitter:description" content="Tourist and student visa services online from Johannesburg: USA, UK, Canada, Schengen, Australia and more. South Africa, neighbours, worldwide." /></head><body>
 <header class="site"><div class="wrap bar"><a class="brand" href="index.html" aria-label="Good Luck Visa Consultants — home"><span class="mark" aria-hidden="true">GL</span><span><b>Good Luck Visa Consultants</b><span>Tourist &amp; student visa help, done carefully</span></span></a>
 <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
